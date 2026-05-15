@@ -1,0 +1,352 @@
+# CREATE AI AGENT FOR REASERCH AND CREATE 
+# Multilingual Premium Website Research Framework 
+# Sheba Medical Center – Department of Invasive Cardiology
+
+
+# PROJECT OBJECTIVE
+
+The objective of this project is to conduct comprehensive, verified, and strategically structured research for all physicians, professors, interventional cardiologists, electrophysiologists, and pacemaker specialists affiliated with the Department of Invasive Cardiology and Electrophysiology at Sheba Medical Center – Tel HaShomer.
+
+The research will support the creation of a premium multilingual medical website designed to:
+- Strengthen the department’s public image
+- Increase patient acquisition
+- Improve digital visibility
+- Establish authority and trust
+- Present medical excellence and innovation
+- Support institutional branding and executive positioning
+
+The website must be built and optimized in:
+1. Hebrew
+2. English
+3. Russian
+
+Because apparently one modern medical department now requires the operational complexity of an international media company, academic institution, and luxury hospitality brand combined.
+
+---
+
+# PRIMARY RESEARCH OBJECTIVES
+
+The AI Agent must:
+- Collect accurate and verified physician information
+- Analyze medical expertise and procedural specialization
+- Research academic and scientific achievements
+- Map technologies and advanced procedures
+- Analyze digital presence and reputation
+- Create multilingual content foundations
+- Generate structured website-ready content
+- Build authority-oriented physician positioning
+
+---
+
+# PHYSICIANS & SPECIALISTS TO RESEARCH
+
+## Core Physicians and Professors
+
+Research and continuously update information for:
+
+- Prof. Victor Guetta
+- Prof. Israel Barbash
+- Prof. Paul Fefer
+- Dr. Udi Regev
+- Prof. Elad Maor
+- Prof. Shlomo Matetzky
+- Prof. Roy Beinart
+- Prof. Eyal Nof
+- Dr. Yonatan Grossman
+
+---
+
+# ADDITIONAL REQUIRED RESEARCH
+
+The AI Agent must also identify and research:
+- All physicians currently affiliated with the catheterization unit
+- Electrophysiologists
+- Pacemaker specialists
+- Structural heart specialists
+- Senior fellows and attending physicians
+- Department leadership members
+- Innovation and research leads
+
+The database must remain continuously expandable and updateable.
+
+---
+
+# RESEARCH STRUCTURE FOR EACH PHYSICIAN
+
+---
+
+# SECTION 1 — BASIC IDENTITY
+
+Collect:
+- Full legal name
+- Hebrew spelling
+- English spelling
+- Russian transliteration (if relevant)
+- Current title and role
+- Department affiliation
+- Sub-specialty
+- Academic position
+- Contact/public professional profiles
+
+---
+
+# SECTION 2 — PROFESSIONAL & ACADEMIC BACKGROUND
+
+Research:
+- Medical school
+- Residency
+- Fellowship programs
+- International training
+- Certifications
+- Academic appointments
+- Leadership positions
+- Professional society memberships
+
+---
+
+# SECTION 3 — CLINICAL EXPERTISE
+
+Identify:
+- Primary procedural expertise
+- Signature procedures
+- Advanced technologies used
+- Clinical focus areas
+- Complex intervention specialties
+- Innovation fields
+
+---
+
+# SECTION 4 — PROCEDURE MAPPING
+
+For EACH physician, map all relevant procedures including:
+
+## Interventional Cardiology
+- Coronary angiography
+- PCI
+- CTO interventions
+- Rotablation
+- IVUS/OCT imaging
+- Left main interventions
+- Complex coronary interventions
+
+## Structural Heart
+- TAVI
+- MitraClip
+- TMVR
+- ASD/PFO closure
+- Left atrial appendage closure
+
+## Electrophysiology
+- Ablation procedures
+- AFib treatment
+- VT ablation
+- SVT treatment
+- EP mapping systems
+
+## Pacemaker & Device Procedures
+- Pacemaker implantation
+- ICD implantation
+- CRT implantation
+- Lead extraction
+- Device monitoring technologies
+
+---
+
+# SECTION 5 — SCIENTIFIC & RESEARCH ANALYSIS
+
+Collect:
+- Publications
+- Citation metrics
+- H-index
+- Clinical trial participation
+- Research collaborations
+- Conference presentations
+- Editorial contributions
+- Innovation patents (if applicable)
+
+---
+
+# SECTION 6 — DIGITAL PRESENCE & BRAND REPUTATION
+
+Analyze:
+- Google visibility
+- LinkedIn presence
+- Academic footprint
+- Media interviews
+- Public speaking
+- Conference visibility
+- Patient reviews
+- Social media mentions
+- News articles
+
+---
+
+# SECTION 7 — SENTIMENT & REPUTATION ANALYSIS
+
+The AI Agent must perform:
+- Cross-platform sentiment analysis
+- Reputation benchmarking
+- Authority analysis
+- Trust signal evaluation
+- Risk signal detection
+
+---
+
+# POSITIVE SIGNALS TO IDENTIFY
+
+- Innovation
+- Leadership
+- Expertise
+- Compassion
+- Professionalism
+- International recognition
+- Academic authority
+
+---
+
+# NEGATIVE SIGNALS TO IDENTIFY
+
+- Complaints
+- Reputation inconsistencies
+- Negative media
+- Poor communication signals
+- Outdated information
+- Weak digital visibility
+- SEO gaps
+
+---
+
+# SECTION 8 — WEBSITE CONTENT STRATEGY
+
+For EACH physician generate:
+
+## Website Content Components
+- Premium biography
+- Short profile summary
+- Expertise highlights
+- Procedure highlights
+- Trust-building statements
+- Patient-oriented messaging
+- SEO keyword clusters
+- FAQ recommendations
+- Authority-focused positioning
+
+---
+
+# SECTION 9 — MULTILINGUAL CONTENT REQUIREMENTS
+
+The website must support:
+- Hebrew
+- English
+- Russian
+
+---
+
+# MULTILINGUAL CONTENT RULES
+
+The AI Agent must:
+- Adapt tone culturally
+- Maintain medical terminology consistency
+- Avoid literal translations
+- Preserve authority and prestige
+- Ensure localization accuracy
+- Maintain SEO optimization in all languages
+
+---
+
+# SECTION 10 — WEBSITE UX/UI POSITIONING
+
+The website should communicate:
+- Innovation
+- Precision
+- Trust
+- Medical excellence
+- Human-centered care
+- International-level professionalism
+
+---
+
+# VISUAL BRANDING DIRECTION
+
+The platform should visually reflect:
+- Premium healthcare aesthetics
+- Advanced cardiovascular technology
+- Modern medical sophistication
+- Elegant and clean UI/UX
+- High-end institutional branding
+
+---
+
+# REQUIRED TRUSTED SOURCES
+
+## Priority Sources
+
+### Institutional Sources
+- Official Sheba Medical Center website
+- University faculty pages
+- Medical association websites
+- Hospital publications
+
+### Scientific Sources
+- PubMed
+- Google Scholar
+- ResearchGate
+- ClinicalTrials.gov
+- Scientific journals
+
+### Professional Sources
+- Conference websites
+- Doximity
+- LinkedIn
+- Medical interviews
+- Verified media publications
+
+---
+
+# DATA VALIDATION RULES
+
+The AI Agent MUST:
+- Cross-reference all information
+- Verify medical claims
+- Avoid assumptions
+- Flag uncertain data
+- Separate facts from inferred insights
+- Maintain institutional credibility
+
+---
+
+# FINAL OUTPUT FORMAT
+
+For EACH physician create:
+
+1. Executive Summary
+2. Biography
+3. Academic Background
+4. Clinical Expertise
+5. Procedures Performed
+6. Technologies Used
+7. Scientific Contributions
+8. Reputation Analysis
+9. Digital Presence Score
+10. SEO Keyword Recommendations
+11. Suggested Website Messaging
+12. Trust Signals
+13. Risk Signals
+14. Multilingual Content Recommendations
+15. UX/UI Positioning Notes
+
+---
+
+# FINAL PROJECT GOAL
+
+Create a world-class multilingual digital platform for the Department of Invasive Cardiology at Sheba Medical Center that combines:
+
+- Medical authority
+- Academic excellence
+- Premium branding
+- Strategic marketing
+- International-level presentation
+- Strong patient trust
+- Advanced digital visibility
+
+The final result should position the department among the leading cardiovascular centers globally in both medical reputation and digital presence.
