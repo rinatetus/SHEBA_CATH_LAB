@@ -1,71 +1,57 @@
-# Sheba Medical Center — Invasive Cardiology Department
-## Premium Multilingual Medical Website Project
+# Sheba Cath Lab Website
 
-**Department:** Invasive Cardiology & Electrophysiology  
-**Institution:** Sheba Medical Center – Tel HaShomer (Leviev Heart Center)  
-**Languages:** Hebrew | English | Russian  
+Premium, image-style website for the **Cath Lab of Sheba Medical Center, Tel
+HaShomer** (Leviev Heart Center): invasive cardiology, structural heart,
+electrophysiology, pediatric catheterization and pulmonary-embolism care.
 
----
+Four languages (English, Russian, Hebrew, Arabic; Hebrew/Arabic fully RTL),
+46 procedures in 6 areas, 22 physicians in 5 teams.
 
-## Project Overview
+> **Status: draft.** The site carries `noindex`, a draft bar and an editorial
+> review page (`#/review`) until the department approves it for launch.
+> Every fact is sourced; nothing is invented. Placeholders for official
+> logos, photos, badges and video are clearly marked — logos are never
+> drawn or redrawn.
 
-This repository contains research, content, and website development for the Department of Invasive Cardiology and Electrophysiology at Sheba Medical Center — one of the world's top-ranked hospitals.
+## Tech
 
-The project goal is to create a **world-class multilingual digital platform** that:
-- Positions the department among the leading cardiovascular centers globally
-- Establishes digital authority for each physician around their unique specialty
-- Supports patient acquisition in Hebrew, English, and Russian markets
-- Showcases academic excellence and medical innovation
+- React 18 + Vite 5, plain JavaScript, react-router-dom 6 with **HashRouter**
+- `base: './'` — the build is portable to any static host, including GitHub Pages
+- One hand-written stylesheet: `src/styles.css`; no UI framework
+- No analytics, no external API calls; Google Fonts only
+  (Playfair Display + Inter, Frank Ruhl Libre + Heebo, Amiri + Cairo)
 
----
+## Run locally
 
-## Physicians
-
-| Physician | Specialty Brand |
-|-----------|----------------|
-| Prof. Victor Guetta | TAVI Pioneer — "World-First" Innovator |
-| Prof. Israel Barbash | Research Powerhouse — NIH + Cleveland Clinic |
-| Prof. Paul Fefer | Structural Heart Master — Director |
-| Prof. Elad Maor | AI + Cardiology — MD PhD Berkeley/Mayo |
-| Prof. Roy Beinart | Elite Arrhythmia — Harvard/Hopkins, Netanyahu's PM |
-| Prof. Eyal Nof | Leadless Pacemaker Pioneer — Micra Israel First |
-| Prof. Shlomo Matetzky | Acute Cardiac Care — CCU Director |
-| Dr. Udi Regev | Interventional Cardiology |
-| Dr. Yonatan Grossman | Cardiology |
-
----
-
-## Project Structure
-
-```
-├── research/
-│   ├── physicians/         Individual physician research reports
-│   └── department/         Department overview research
-├── content/
-│   ├── he/                 Hebrew website content
-│   ├── en/                 English website content
-│   └── ru/                 Russian website content
-├── website/                Website development files
-└── seo/                    SEO strategy and keywords
+```bash
+npm install
+npm run dev      # local preview
+npm run build    # static site in dist/
+npm run preview  # preview the production build
 ```
 
----
+## Publish (GitHub Pages)
 
-## Research Methodology
+A ready workflow lives at `.github/workflows/deploy.yml` (build +
+deploy-pages on push to `main`). Once the GitHub repository exists:
 
-All physician research follows a 15-section framework:
-1. Basic Identity (HE/EN/RU)
-2. Professional & Academic Background
-3. Clinical Expertise & Brand
-4. Procedure Mapping (full spectrum)
-5. Scientific & Research Analysis
-6. Digital Presence & Score
-7. Sentiment & Reputation Analysis
-8. Website Content (biography, messaging)
-9. SEO Keywords (3 languages)
-10. Multilingual Content (HE/EN/RU)
-11. UX/UI Positioning
+1. Push this folder to the repository's `main` branch.
+2. In the repository: **Settings → Pages → Build and deployment →
+   Source: GitHub Actions**.
+3. The workflow builds and publishes `dist/` automatically.
 
----
+Hash routing + relative base mean no extra configuration is needed, and the
+same `dist/` can be dropped on any static host.
 
-*Built with Claude Code | Leviev Heart Center | Sheba Medical Center*
+## Before public launch
+
+See the full checklist in `docs/SITE_BUILD_PROMPT.md` and on the site's
+`#/review` page. In short:
+
+- Replace placeholder assets with official files via `src/config.js`
+  (logos, Cath Lab artwork, Newsweek badge, building photo, brand film,
+  physician portraits, procedure info/video, contact mailto, social URLs).
+- Verify every fact/title against sources; obtain each physician's approval.
+- Native-speaker review of the Russian, Hebrew and Arabic medical text.
+- Set `SHOW_REVIEW_NOTES = false` in `src/config.js`.
+- Remove `<meta name="robots" content="noindex">` from `index.html`.
