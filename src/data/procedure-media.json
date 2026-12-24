@@ -1,0 +1,324 @@
+{
+  "coronary-angiography": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "right-heart-catheterization": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "ffr": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "ivus": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "oct": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "coronary-function-testing": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "left-ventriculography": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "pci-stent": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "complex-pci-cto": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "atherectomy": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "lithotripsy": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "drug-coated-balloon": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "left-main-bifurcation-pci": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "coronary-thrombectomy": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "tavi": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "teer-mitral": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "teer-tricuspid": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "laao": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "pfo-closure": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "asd-closure": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "paravalvular-leak-closure": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "basilica": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "sesame": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "tmvr": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "ttvr": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "tpvr": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "balloon-valvuloplasty": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "iabp": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "impella": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "va-ecmo": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "ekos-thrombolysis": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "pe-thrombectomy": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "pert": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "af-ablation-rf": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "cryoablation": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "pfa": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "svt-ablation": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "vt-ablation": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "pacemaker": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "leadless-pacemaker": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "icd": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "crt": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "conduction-system-pacing": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "lead-extraction": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "loop-recorder": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "radioablation": {
+    "info": {},
+    "video": {
+      "src": "",
+      "poster": ""
+    }
+  }
+}
